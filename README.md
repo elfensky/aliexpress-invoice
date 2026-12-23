@@ -1,8 +1,8 @@
 # AliExpress Invoice
 
-[![Install](https://img.shields.io/badge/%E2%96%BC%20Install%20userscript-Tampermonkey-2ea44f?style=for-the-badge)](https://raw.githubusercontent.com/elfensky/aliexpress-invoice/main/aliexpress-invoice.user.js)
+[![Install userscript with Violentmonkey](docs/install.svg)](https://raw.githubusercontent.com/elfensky/aliexpress-invoice/main/aliexpress-invoice.user.js)
 
-A userscript for Tampermonkey. It adds a **Generate invoice** button to your AliExpress orders and prints each order as a purchase receipt in PDF form.
+A userscript for Violentmonkey. It adds a **Generate invoice** button to your AliExpress orders and prints each order as a purchase receipt in PDF form.
 
 AliExpress has a receipt page for every order. That page omits the VAT amount, has no buyer or seller block, and its Download button saves an image. This script reads the same order data and formats it as a document. It shows the buyer with VAT number, the seller, the items, every amount AliExpress reports, and the VAT included in the total.
 
@@ -18,11 +18,13 @@ The receipt and the dialog use sample data. The orders list and the order page a
 
 ## Install
 
-1. Install [Tampermonkey](https://www.tampermonkey.net/) or Violentmonkey.
+1. Install [Violentmonkey](https://violentmonkey.github.io/get-it/), an open-source userscript manager. If Chrome or Edge asks, allow user scripts in the details of the extension.
 2. Click the **Install** button at the top of this page. The extension opens its install screen.
 3. Open or reload your [AliExpress orders](https://www.aliexpress.com/p/order/index.html).
 
 Updates arrive through the script's `@updateURL`. You do not have to reinstall.
+
+**Moving from Tampermonkey:** disable the script there before you install it in Violentmonkey. Your buyer details stay, because the browser stores them for `aliexpress.com`.
 
 ## Use
 
